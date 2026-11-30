@@ -1,0 +1,14 @@
+# 固件与备份
+*.bin
+*.ipk
+*.tar.gz
+*.zip
+*.img
+
+# 个人备份目录
+backup/
+backup-config/
+fw/
+
+# 日志
+*.log
