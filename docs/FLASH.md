@@ -78,6 +78,19 @@ curl -s $BASE/sha256sums | grep $IMG | sha256sum -c -
 
 **务必校验 sha256。** 不完整的固件是所有砖的来源。
 
+### 2.3 官方镜像校验值（24.10.0）
+
+以下为本项目实测使用的镜像，字节数与哈希均已核对：
+
+| 镜像 | 大小 | SHA-256 |
+|---|---|---|
+| `...-cr6606-squashfs-firmware.bin` | 9,699,328 B | `234674bb757d9c4564018fa7c35efbc99d60eaa0a3207cb2234da072e0533018` |
+| `...-cr6606-initramfs-kernel.bin` | 7,336,838 B | `bee3812688a6a1f4825e572efd2a8d20d98594b1471858180e51c3bb3f35e34e` |
+
+> 本项目**不分发固件二进制**。官方地址是唯一权威来源，请从
+> `https://downloads.openwrt.org/releases/24.10.0/targets/ramips/mt7621/`
+> 下载后自行核对上方哈希。
+
 ---
 
 ## 3. 备份（不可跳过）
