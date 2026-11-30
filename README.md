@@ -10,6 +10,7 @@
   <img alt="OpenWrt" src="https://img.shields.io/badge/OpenWrt-24.10-00B5E2?style=flat-square">
   <img alt="Target" src="https://img.shields.io/badge/target-ramips%2Fmt7621-3d8b40?style=flat-square">
   <img alt="Status" src="https://img.shields.io/badge/status-%E5%AE%9E%E6%9C%BA%E9%AA%8C%E8%AF%81-success?style=flat-square">
+  <a href="https://github.com/Alpenl/ra71-openwrt/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Alpenl/ra71-openwrt?style=flat-square&color=3d8b40"></a>
   <img alt="License" src="https://img.shields.io/badge/license-MIT-5a6472?style=flat-square">
 </p>
 
@@ -83,6 +84,12 @@ done
 逐个核对体积是否与 `/proc/mtd` 一致。**没有备份不要继续。**
 
 ### 2. 下载镜像
+
+两种来源任选，**下载后都要核对 SHA-256**：
+
+- **本仓库 Release**（国内下载更快，附 `SHA256SUMS-24.10.txt`）：
+  <https://github.com/Alpenl/ra71-openwrt/releases/latest>
+- **OpenWrt 官方**（权威来源）：
 
 ```sh
 BASE=https://downloads.openwrt.org/releases/24.10.0/targets/ramips/mt7621
